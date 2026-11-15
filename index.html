@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aulia Shop - Kerudung Viscose</title>
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="aulia_header" id="aulia_header">
+  <div class="aulia_wadah aulia_bar">
+    <a class="aulia_logo" href="#aulia_beranda"><img src="images/logo.png" alt="Logo Aulia Shop">Aulia <b>Shop</b></a>
+    <nav class="aulia_nav" id="aulia_nav">
+      <a href="#aulia_beranda">Beranda</a>
+      <a href="#aulia_koleksi">Koleksi</a>
+      <a href="#aulia_produk">Produk</a>
+      <a href="#aulia_promo">Promo</a>
+      <a href="#aulia_tentang">Tentang</a>
+      <a href="#aulia_testimoni">Testimoni</a>
+      <a href="#aulia_kontak">Kontak</a>
+    </nav>
+    <button class="aulia_ikon" id="aulia_tbl_keranjang" aria-label="Keranjang"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></svg><span id="aulia_jml">0</span></button>
+    <button class="aulia_ikon aulia_burger" id="aulia_tbl_menu" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <!-- 1. BERANDA -->
+  <section class="aulia_hero" id="aulia_beranda">
+    <div class="aulia_wadah">
+      <div>
+        <h1>Kerudung Viscose Lembut, <span>Tampil Anggun</span> Setiap Hari</h1>
+        <p>Aulia Shop menghadirkan kerudung viscose polos dan printed dengan bahan yang lembut, nyaman dipakai, dan jatuh cantik di wajah.</p>
+        <a class="aulia_btn" href="#aulia_produk">Belanja Sekarang</a>
+        <a class="aulia_btn aulia_btn_garis" href="#aulia_koleksi">Lihat Koleksi</a>
+      </div>
+      <div class="aulia_hero_foto">
+        <img src="images/pastel-pink.jpg" alt="Kerudung viscose pastel pink Aulia Shop">
+        <span class="aulia_label">Viscose Pastel Pink Series</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. KOLEKSI -->
+  <section class="aulia_seksi" id="aulia_koleksi">
+    <div class="aulia_wadah">
+      <h2 class="aulia_judul">Koleksi Pilihan</h2>
+      <p class="aulia_sub">Pilih koleksi favoritmu, lalu lihat semua produknya</p>
+      <div class="aulia_koleksi_daftar">
+        <a class="aulia_koleksi" href="#aulia_produk" data-kat="Printed"><img src="images/rose-veil.jpg" alt="Koleksi printed"><span>Printed Collection</span></a>
+        <a class="aulia_koleksi" href="#aulia_produk" data-kat="Polos"><img src="images/pastel-pink.jpg" alt="Koleksi pastel pink"><span>Pastel Pink</span></a>
+        <a class="aulia_koleksi" href="#aulia_produk" data-kat="Polos"><img src="images/chocolate.jpg" alt="Koleksi chocolate"><span>Chocolate Series</span></a>
+        <a class="aulia_koleksi" href="#aulia_produk" data-kat="Polos"><img src="images/neutral.jpg" alt="Koleksi neutral"><span>Neutral Series</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PRODUK -->
+  <section class="aulia_seksi aulia_gelap" id="aulia_produk">
+    <div class="aulia_wadah">
+      <h2 class="aulia_judul">Semua Produk</h2>
+      <p class="aulia_sub">Cari, filter, dan masukkan ke keranjang</p>
+      <div class="aulia_alat">
+        <input type="search" id="aulia_cari" placeholder="Cari kerudung...">
+        <select id="aulia_urut">
+          <option value="">Urutkan</option>
+          <option value="naik">Harga terendah</option>
+          <option value="turun">Harga tertinggi</option>
+        </select>
+      </div>
+      <div class="aulia_alat" id="aulia_chip"></div>
+      <div id="aulia_grid"></div>
+    </div>
+  </section>
+
+  <!-- 4. PROMO -->
+  <section class="aulia_seksi" id="aulia_promo">
+    <div class="aulia_wadah">
+      <div class="aulia_promo">
+        <h2>Flash Sale Hari Ini!</h2>
+        <p>Diskon spesial kerudung viscose dan gratis ongkir untuk belanja minimal Rp150.000</p>
+        <p>Promo berakhir dalam</p>
+        <div id="aulia_hitung">00:00:00</div>
+        <p style="margin-top:16px"><a class="aulia_btn" style="background:#fff;color:#d63384;border-color:#fff" href="#aulia_produk">Belanja Sekarang</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. TENTANG -->
+  <section class="aulia_seksi aulia_gelap" id="aulia_tentang">
+    <div class="aulia_wadah aulia_tentang">
+      <img src="images/cokelat-elegan.jpg" alt="Kerudung viscose cokelat elegan">
+      <div>
+        <h2 class="aulia_judul" style="text-align:left">Tentang Aulia Shop</h2>
+        <p>Aulia Shop adalah toko kerudung yang khusus menghadirkan bahan viscose. Setiap model dipilih agar nyaman dipakai seharian, mudah ditata, dan tetap terlihat elegan.</p>
+        <p>Tersedia pilihan polos dengan warna pastel, cokelat, dan netral, juga motif printed eksklusif.</p>
+        <div class="aulia_manfaat">
+          <div>Bahan Lembut</div>
+          <div>Nyaman Dipakai</div>
+          <div>Tampilan Elegan</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. TESTIMONI -->
+  <section class="aulia_seksi" id="aulia_testimoni">
+    <div class="aulia_wadah">
+      <h2 class="aulia_judul">Kata Pelanggan</h2>
+      <p class="aulia_sub">Cerita mereka yang sudah memakai kerudung Aulia Shop</p>
+      <div class="aulia_testi_daftar">
+        <div class="aulia_testi"><p class="aulia_bintang">★★★★★</p><p>“Bahannya adem dan lembut banget, jatuhnya cantik. Warnanya sesuai foto!”</p><b>Nabila</b></div>
+        <div class="aulia_testi"><p class="aulia_bintang">★★★★★</p><p>“Motif printed-nya mewah, tidak gampang kusut. Pasti beli warna lainnya.”</p><b>Citra</b></div>
+        <div class="aulia_testi"><p class="aulia_bintang">★★★★★</p><p>“Pengiriman cepat dan packing-nya rapi. Label Aulia Shop-nya lucu.”</p><b>Salsa</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. KONTAK -->
+  <section class="aulia_seksi aulia_gelap" id="aulia_kontak">
+    <div class="aulia_wadah">
+      <h2 class="aulia_judul">Hubungi Kami</h2>
+      <p class="aulia_sub">Kirim pesan langsung kepada pemilik toko</p>
+      <div class="aulia_kontak">
+        <form class="aulia_form" id="aulia_form">
+          <input type="text" id="aulia_nama" placeholder="Nama lengkap" required>
+          <input type="email" id="aulia_email" placeholder="Email" required>
+          <textarea id="aulia_pesan" placeholder="Tulis pesanmu di sini..." required></textarea>
+          <button class="aulia_btn" type="submit">Kirim Pesan</button>
+        </form>
+        <ul>
+          <li>Email: queenprincess@gmail.com</li>
+          <li>Alamat: Tasikmalaya, Jawa Barat, Indonesia</li>
+          <li>Jam buka: setiap hari, 08.00 - 21.00 WIB</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="aulia_footer">© 2026 Aulia Shop. Kerudung Viscose. Dibuat oleh Aulia Firdaus.</footer>
+
+<!-- KERANJANG -->
+<div class="aulia_tirai" id="aulia_tirai"></div>
+<aside class="aulia_laci" id="aulia_laci">
+  <div class="aulia_laci_kepala"><h3>Keranjang</h3><button class="aulia_ikon" id="aulia_tutup" aria-label="Tutup">✕</button></div>
+  <div id="aulia_isi"></div>
+  <div class="aulia_total"><span>Total</span><span id="aulia_total">Rp0</span></div>
+  <div id="aulia_ongkir"></div>
+  <button class="aulia_btn" id="aulia_checkout" style="width:100%;margin:0">Checkout</button>
+</aside>
+<div id="aulia_toast"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
